@@ -107,14 +107,14 @@ export const Header: React.FC<HeaderProps> = ({
             </div>
 
             <a
-              href="https://github.com/jtbeers/vc-investment-analyst"
+              href="https://github.com/jtbeers/DIRK"
               target="_blank"
               rel="noreferrer"
               className="p-2 text-slate-400 hover:text-white rounded-lg hover:bg-slate-800 transition-colors flex items-center gap-1 text-xs"
               title="View on GitHub"
             >
               <GitBranch className="w-4 h-4" />
-              <span className="hidden sm:inline font-mono">Repository</span>
+              <span className="hidden sm:inline font-mono">GitHub Repo</span>
             </a>
           </div>
         </div>

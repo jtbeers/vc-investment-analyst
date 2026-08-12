@@ -16,7 +16,7 @@ export async function syncDiligenceMemoToGithub(
   githubToken?: string
 ): Promise<{ success: boolean; message: string; fileUrl?: string }> {
   const repoOwner = 'jtbeers';
-  const repoName = 'vc-investment-analyst';
+  const repoName = 'DIRK';
   const fileName = `diligence_memos/${companyName.toLowerCase().replace(/[^a-z0-9]/g, '_')}_memo.json`;
 
   if (!githubToken) {

@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import type { DiligenceResult } from '../types/vc';
-import { exportMemoToPDF } from '../utils/pdfGenerator';
+import { exportMemoToPDF, generatePrintableHTMLPDF } from '../utils/pdfGenerator';
 import { syncDiligenceMemoToGithub } from '../services/githubSyncService';
 import confetti from 'canvas-confetti';
 import {
@@ -46,9 +46,14 @@ export const PreICMemoView: React.FC<PreICMemoViewProps> = ({ result, onNewAnaly
 
   const handleExportPDF = async () => {
     try {
-      await exportMemoToPDF('pre-ic-memo-content', memo.company_name);
-    } catch {
-      alert('Error exporting PDF. Please check browser console.');
+      if (activeSubTab !== 'memo') {
+        setActiveSubTab('memo');
+        await new Promise(r => setTimeout(r, 100));
+      }
+      await exportMemoToPDF('pre-ic-memo-content', memo);
+    } catch (err) {
+      console.warn('Primary PDF export failed, using printable fallback:', err);
+      generatePrintableHTMLPDF(memo);
     }
   };
 
@@ -435,7 +440,7 @@ export const PreICMemoView: React.FC<PreICMemoViewProps> = ({ result, onNewAnaly
             <div className="flex items-center justify-between mb-3">
               <div className="flex items-center space-x-2">
                 <GitBranch className="w-5 h-5 text-slate-100" />
-                <h3 className="text-sm font-bold text-slate-100">GitHub Repository Sync (vc-investment-analyst)</h3>
+                <h3 className="text-sm font-bold text-slate-100">GitHub Repository Sync (jtbeers/DIRK)</h3>
               </div>
               <span className="text-xs text-slate-400">Sync memo directly to repo folder</span>
             </div>
