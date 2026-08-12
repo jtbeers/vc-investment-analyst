@@ -142,7 +142,7 @@ export function App() {
         <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-2">
           <span>Autonomous VC Investment Analyst Agent &copy; {new Date().getFullYear()}</span>
           <span className="font-mono text-slate-400">
-            Path: <strong className="text-slate-300">/home/hans/dev/vc-investment-analyst</strong> | Repo: <a href="https://github.com/jtbeers/DIRK" target="_blank" rel="noreferrer" className="text-emerald-400 hover:underline">jtbeers/DIRK</a>
+            Path: <strong className="text-slate-300">/home/hans/dev/vc-investment-analyst</strong> | Repo: <a href="https://github.com/jtbeers/vc-investment-analyst" target="_blank" rel="noreferrer" className="text-emerald-400 hover:underline">jtbeers/vc-investment-analyst</a>
           </span>
         </div>
       </footer>

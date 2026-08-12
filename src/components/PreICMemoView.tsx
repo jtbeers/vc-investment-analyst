@@ -440,7 +440,7 @@ export const PreICMemoView: React.FC<PreICMemoViewProps> = ({ result, onNewAnaly
             <div className="flex items-center justify-between mb-3">
               <div className="flex items-center space-x-2">
                 <GitBranch className="w-5 h-5 text-slate-100" />
-                <h3 className="text-sm font-bold text-slate-100">GitHub Repository Sync (jtbeers/DIRK)</h3>
+                <h3 className="text-sm font-bold text-slate-100">GitHub Repository Sync (jtbeers/vc-investment-analyst)</h3>
               </div>
               <span className="text-xs text-slate-400">Sync memo directly to repo folder</span>
             </div>

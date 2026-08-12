@@ -107,7 +107,7 @@ export const Header: React.FC<HeaderProps> = ({
             </div>
 
             <a
-              href="https://github.com/jtbeers/DIRK"
+              href="https://github.com/jtbeers/vc-investment-analyst"
               target="_blank"
               rel="noreferrer"
               className="p-2 text-slate-400 hover:text-white rounded-lg hover:bg-slate-800 transition-colors flex items-center gap-1 text-xs"
