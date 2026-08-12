@@ -29,12 +29,12 @@ export const Header: React.FC<HeaderProps> = ({
             </div>
             <div>
               <div className="flex items-center space-x-2">
-                <h1 className="text-lg font-bold text-slate-100 tracking-tight">DIRK VC Analyst</h1>
+                <h1 className="text-lg font-bold text-slate-100 tracking-tight">VC Investment Analyst Agent</h1>
                 <span className="text-xs px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-400 font-medium border border-emerald-500/30">
                   Dual-AI v2.0
                 </span>
               </div>
-              <p className="text-xs text-slate-400">Autonomous Investment Diligence Agent</p>
+              <p className="text-xs text-slate-400">Autonomous Pre-IC Screening & Diligence Platform</p>
             </div>
           </div>
 
@@ -107,14 +107,14 @@ export const Header: React.FC<HeaderProps> = ({
             </div>
 
             <a
-              href="https://github.com/jtbeers/DIRK"
+              href="https://github.com/jtbeers/vc-investment-analyst"
               target="_blank"
               rel="noreferrer"
               className="p-2 text-slate-400 hover:text-white rounded-lg hover:bg-slate-800 transition-colors flex items-center gap-1 text-xs"
               title="View on GitHub"
             >
               <GitBranch className="w-4 h-4" />
-              <span className="hidden sm:inline font-mono">DIRK</span>
+              <span className="hidden sm:inline font-mono">Repository</span>
             </a>
           </div>
         </div>

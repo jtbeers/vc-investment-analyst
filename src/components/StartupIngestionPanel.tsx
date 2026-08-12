@@ -279,7 +279,7 @@ export const StartupIngestionPanel: React.FC<StartupIngestionPanelProps> = ({
           }`}
         >
           <Sparkles className={`w-5 h-5 ${isAnalyzing ? 'animate-spin' : ''}`} />
-          <span>{isAnalyzing ? 'Running Dual-AI Evaluation...' : 'Analyze Deal with DIRK Agent'}</span>
+          <span>{isAnalyzing ? 'Running Dual-AI Evaluation...' : 'Analyze Deal with VC Agent'}</span>
         </button>
       </div>
     </div>

@@ -1,8 +1,8 @@
-# DIRK — Autonomous VC Investment Analyst Agent 🛡️📈
+# Venture Capital Investment Analyst Agent 🛡️📈
 
-**DIRK VC Analyst** is an autonomous Venture Capital Investment Analyst Agent platform designed for early-stage venture funds, angel syndicates, and investment committees. It ingests startup pitch materials, decks, and financial models, then critically evaluates candidate companies against strict fund mandates and objective external data (real-time **arXiv** preprints and **Yahoo Finance** public market comparables).
+The **Venture Capital Investment Analyst Agent** is an autonomous AI diligence platform designed for early-stage venture funds, angel syndicates, and investment committees. It ingests startup pitch materials, decks, and financial models, then critically evaluates candidate companies against strict fund mandates and objective external data (real-time **arXiv** preprints and **Yahoo Finance** public market comparables).
 
-Built with a **Dual-AI Evaluation Pipeline**, DIRK analyzes input claims for completeness and hype before running multidimensional VC analysis, and subjects every candidate memo to a post-generation quality and schema rigor audit.
+Built with a **Dual-AI Evaluation Pipeline**, the agent analyzes input claims for completeness and hype before running multidimensional VC analysis, and subjects every candidate memo to a post-generation quality and schema rigor audit.
 
 ---
 
@@ -45,7 +45,7 @@ Outputs standard JSON conforming to the prompt specification:
 ### 6. 📄 Export & GitHub Sync
 - **PDF Export**: Generate formatted Pre-IC Screening Memos as PDF via `jspdf` and `html2canvas`.
 - **JSON Exporter**: Instant download of raw structured memo JSON.
-- **GitHub Sync**: Push memo reports directly to your GitHub repository (`jtbeers/DIRK`).
+- **GitHub Sync**: Push memo reports directly to your GitHub repository (`jtbeers/vc-investment-analyst`).
 
 ---
 
@@ -85,8 +85,8 @@ The application will run locally at `http://localhost:5173`.
 ## 🐙 Git Repository
 
 - **Local Path**: `/home/hans/dev/vc-investment-analyst`
-- **GitHub Remote**: `https://github.com/jtbeers/DIRK.git`
+- **GitHub Remote**: `https://github.com/jtbeers/vc-investment-analyst.git`
 
 ---
 
-*DIRK VC Analyst &copy; 2026 — Developed in `/home/hans/dev/vc-investment-analyst`*
+*Venture Capital Investment Analyst Agent &copy; 2026 — Developed in `/home/hans/dev/vc-investment-analyst`*

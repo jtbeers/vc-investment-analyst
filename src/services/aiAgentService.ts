@@ -257,7 +257,7 @@ Respond strictly in raw valid JSON without markdown wrapping matching this exact
       cited_arxiv_papers: arxivPapers,
       market_comps: marketComps
     },
-    model_used: groqKey ? 'Groq Llama 3.3 70B' : openrouterKey ? 'OpenRouter DeepSeek R1' : 'DIRK Autonomous VC Engine'
+    model_used: groqKey ? 'Groq Llama 3.3 70B' : openrouterKey ? 'OpenRouter DeepSeek R1' : 'Autonomous VC Intelligence Engine'
   };
 }
 
@@ -308,7 +308,7 @@ export async function runAIOutputAuditor(memo: PreICMemo): Promise<DualAIEvaluat
     bear_case_sentences: bearSentences,
     hallucination_check_pass: true,
     critic_notes: notes.join(' '),
-    auditor_model: 'DIRK Dual-AI Quality & Rigor Auditor v2.0',
+    auditor_model: 'Dual-AI Quality & Rigor Auditor v2.0',
     timestamp: new Date().toISOString()
   };
 }

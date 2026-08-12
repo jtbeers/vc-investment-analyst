@@ -51,7 +51,7 @@ export const FundThesisPanel: React.FC<FundThesisPanelProps> = ({ thesis, onSave
           </div>
           <div>
             <h2 className="text-xl font-bold text-slate-100">Fund Investment Thesis Mandate</h2>
-            <p className="text-xs text-slate-400">Strict criteria used by DIRK VC Analyst for Pass/Fail alignment</p>
+            <p className="text-xs text-slate-400">Strict criteria used by VC Investment Analyst Agent for Pass/Fail alignment</p>
           </div>
         </div>
 

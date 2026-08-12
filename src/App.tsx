@@ -16,7 +16,7 @@ import { DealHistoryView } from './components/DealHistoryView';
 export function App() {
   const [activeTab, setActiveTab] = useState<'diligence' | 'explorer' | 'history' | 'thesis'>('diligence');
   const [thesis, setThesis] = useState<FundThesis>(() => {
-    const saved = localStorage.getItem('dirk_fund_thesis');
+    const saved = localStorage.getItem('vc_fund_thesis');
     return saved ? JSON.parse(saved) : DEFAULT_FUND_THESIS;
   });
 
@@ -26,16 +26,16 @@ export function App() {
   const [currentResult, setCurrentResult] = useState<DiligenceResult | null>(null);
 
   const [dealHistory, setDealHistory] = useState<DiligenceResult[]>(() => {
-    const saved = localStorage.getItem('dirk_deal_history');
+    const saved = localStorage.getItem('vc_deal_history');
     return saved ? JSON.parse(saved) : [];
   });
 
   useEffect(() => {
-    localStorage.setItem('dirk_fund_thesis', JSON.stringify(thesis));
+    localStorage.setItem('vc_fund_thesis', JSON.stringify(thesis));
   }, [thesis]);
 
   useEffect(() => {
-    localStorage.setItem('dirk_deal_history', JSON.stringify(dealHistory));
+    localStorage.setItem('vc_deal_history', JSON.stringify(dealHistory));
   }, [dealHistory]);
 
   const handleRunDiligence = async (startup: StartupData) => {
@@ -140,9 +140,9 @@ export function App() {
       {/* Footer */}
       <footer className="bg-slate-900 border-t border-slate-800 py-6 text-center text-xs text-slate-500">
         <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-2">
-          <span>DIRK Autonomous VC Investment Analyst Agent &copy; {new Date().getFullYear()}</span>
+          <span>Autonomous VC Investment Analyst Agent &copy; {new Date().getFullYear()}</span>
           <span className="font-mono text-slate-400">
-            Path: <strong className="text-slate-300">/home/hans/dev/vc-investment-analyst</strong> | Repo: <strong className="text-slate-300">jtbeers/DIRK</strong>
+            Path: <strong className="text-slate-300">/home/hans/dev/vc-investment-analyst</strong> | Repo: <strong className="text-slate-300">jtbeers/vc-investment-analyst</strong>
           </span>
         </div>
       </footer>
